@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!--Bootstrap-CSS-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <!-- Eigen CSS -->
+        <link rel="stylesheet" href="style.css">  
+        <title>Mijn pagina</title>
+    </head>
+
+    <body class="bg-primary">
+    
+<!--responsief menu, titel, drie links naar drie verschillende pagina's (home, over mij, contact)-->
+  <!-- Header / Navbar -->
+<header>
+<nav class="navbar navbar-expand-lg navbar-light bg-primary-subtle shadow-sm">
+  <div class="container">
+<a class="navbar-brand fw-semibold" href="index.html">Kristel Kasius</a>
+    <!-- (mobiel) -->
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#mainMenu"
+            aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- menu rechts uitgelijnd-->
+    <div class="collapse navbar-collapse justify-content-end" id="mainMenu">
+      <ul class="navbar-nav nav-pills gap-2 text-center">
+        <li class="nav-item">
+          <a class="nav-link  px-4" href="index.html" aria-current="page">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-4" href="overmij.html">Over mij</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active px-4" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+    </header>
+
+
+<!--welkomstbericht-->
+
+<!--niet 100% breed totdat schermbreedte van 576px is bereikt-->
+    <div class="container-sm mt-5 mb-5">        
+<!--contactformulier, naam, email, bericht, verzendknop-->        
+<main>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+
+        <div class="card shadow-lg border-0">
+          <div class="card-body p-5">
+            <h1 class="text-center mb-4">Contact</h1>
+
+        <form>
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Voornaam</label>
+              <input type="text" class="form-control" placeholder="Voornaam">
+            </div>
+
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Achternaam</label>
+              <input type="text" class="form-control" placeholder="Achternaam">
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">E-mail</label>
+            <input type="email" class="form-control" placeholder="naam@voorbeeld.com">
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label">Bericht</label>
+            <textarea class="form-control" rows="5"></textarea>
+          </div>
+
+          <div class="text-center">
+            <button type="submit" class="btn btn-primary px-4">
+              Versturen
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    </div>
+  </div>
+</main>
+    </div>
+
+    <!-- footer     minimaal 200px hoog, copyright -->
+ <footer class="footer-custom mt-5">
+  <div class="container text-center">
+    <p class="mb-2 fw-semibold">KMK</p>
+    <p class="mb-0">
+      © 2026 – Alle rechten voorbehouden
+    </p>
+  </div>
+</footer>
+
+<!--Bootstrap Javascript-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
